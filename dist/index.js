@@ -39564,7 +39564,7 @@ function octokit_getOctokit(token, options, ...additionalPlugins) {
 }
 
 ;// ./package.json
-const package_namespaceObject = /*#__PURE__*/JSON.parse('{"UU":"@amezin/detect-changes-action","rE":"2.2.6"}');
+const package_namespaceObject = /*#__PURE__*/JSON.parse('{"UU":"@amezin/detect-changes-action","rE":"2.2.7"}');
 ;// ./src/main.ts
 
 
